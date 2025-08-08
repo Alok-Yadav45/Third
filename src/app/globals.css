@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+.container-1 {
+  display: flex;
+
+  flex-direction: row;
+  background-color: red;
+  ;
+  margin: 20px;
+  height: 30vh;
+}
+
+.box-one {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: auto;
+  height: 30vh;
+  width: 35vw;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+  font-size: 25px;
+
+}
+
+.box-two {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: auto;
+  height: 30vh;
+  width: 30vw;
+  background-color: blue;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  font-size: 25px;
+  ;
+
+}
+
+.box-three {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: auto;
+  height: 30vh;
+  width: 35vw;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  font-size: 25px;
+}
+
+.container-2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  background-color: red;
+  ;
+  margin: 20px;
+  height: 30vh;
+}
+
+.box-four {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: auto;
+  height: 30vh;
+  width: 42vw;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+  font-size: 25px;
+
+}
+
+.box-five {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: auto;
+  height: 30vh;
+  width: 16vw;
+  background-color: blue;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  font-size: 25px;
+  ;
+
+}
+
+.box-six {
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  padding: auto;
+  height: 30vh;
+  width: 42vw;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  font-size: 25px;
+}
+
+.container-3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  background-color: red;
+  ;
+  margin: 20px;
+  height: 30vh;
+}
+
+.box-seven {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: auto;
+  height: 30vh;
+  width: 47vw;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+  font-size: 25px;
+
+}
+
+.box-eight {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: auto;
+  height: 30vh;
+  width: 6vw;
+  background-color: blue;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  font-size: 25px;
+  ;
+
+}
+
+.box-nine {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: auto;
+  height: 30vh;
+  width: 47vw;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  font-size: 25px;
+}
